@@ -1,0 +1,94 @@
+##
+## Blackarts Linux repository mirrorlist
+## Generated on 2024-07-24
+##
+
+# Blackarts mirrors
+# Use rankmirrors(1) to get a list of the fastest mirrors for your location,
+# e.g.: rankmirrors -v -n 5 /etc/pacman.d/mirrorlist
+# Then put the resulting list on top of this file.
+
+# Default mirrors
+Server = https://mirrors.dotsrc.org/blackarts-linux/repos/$repo/os/$arch
+Server = https://mirror.clarkson.edu/blackarts-linux/repos/$repo/os/$arch
+Server = http://ftp.ntua.gr/pub/linux/blackarts-linux/$repo/os/$arch
+
+## Europe
+# Czech Republic
+Server = https://ftp.sh.cvut.cz/blackarts-linux/$repo/os/$arch
+# Denmark
+Server = https://mirrors.dotsrc.org/blackarts-linux/repos/$repo/os/$arch
+Server = https://mirror.group.one/blackarts/$repo/os/$arch
+# France
+Server = https://blackarts.cccp.io/$repo/os/$arch
+Server = https://ftp.crifo.org/blackarts/repos/$repo/os/$arch
+Server = https://mirror.opensrv.org/blackartslinux/$repo/os/$arch
+# Hungary
+Server = https://quantum-mirror.hu/mirrors/pub/blackarts-linux/$repo/os/$arch
+# Germany
+Server = https://mirror.netcologne.de/blackarts-linux/$repo/os/$arch
+Server = http://mirrors.redcorelinux.org/blackartslinux/$repo/os/$arch
+Server = https://mirror.pascalpuffke.de/blackarts-linux/$repo/os/$arch
+Server = https://ftp.uni-bayreuth.de/linux/blackarts-linux/$repo/os/$arch
+Server = https://ftp.halifax.rwth-aachen.de/blackartslinux/$repo/os/$arch
+Server = https://blackarts.unixpeople.org/repos/$repo/os/$arch
+Server = https://mirror1.blackartslinux.org/repos/$repo/os/$arch
+Server = https://eu-mirror.blackartslinux.org/repos/$repo/os/$arch
+Server = https://tools.sphnet.in/mirror/blackarts/$repo/os/$arch
+# Greece
+Server = https://ftp.cc.uoc.gr/mirrors/linux/blackartslinux/$repo/os/$arch
+Server = http://ftp.ntua.gr/pub/linux/blackarts-linux/$repo/os/$arch
+# Monaco
+Server = https://mirrors.qontinuum.space/blackartslinux/$repo/os/$arch
+# Poland
+Server = https://blackarts.sakamoto.pl/$repo/os/$arch
+# Romania
+Server = https://hitman.go.ro/mirror/blackarts-linux/$repo/os/$arch
+# Russia
+Server = https://mirror.infirium.ru/blackartslinux/$repo/os/$arch
+# Sweden
+Server = https://ftp.ludd.ltu.se/mirrors/blackarts/$repo/os/$arch
+# Switzerland
+Server = https://blackarts.kurdy.org/$repo/os/$arch
+# United Kingdom
+Server = http://artist.blackartslinux.org/repos/$repo/os/$arch
+Server = https://mirror.vinehost.net/blackarts-linux/$repo/os/$arch
+
+## North America
+# United States
+Server = https://blackarts.wheaton.edu/repos/$repo/os/$arch
+Server = https://mirror.clarkson.edu/blackarts-linux/repos/$repo/os/$arch
+Server = https://mirrors.rit.edu/blackartslinux/$repo/os/$arch
+Server = https://mirrors.ocf.berkeley.edu/blackarts-linux/$repo/os/$arch
+Server = http://www.nylxs.com/mirror/repos/$repo/os/$arch
+Server = https://us-mirror.blackartslinux.org/$repo/os/$arch
+Server = https://gnlug.org/pub/blackarts-linux/$repo/os/$arch
+# Canada
+Server = https://mirror.csclub.uwaterloo.ca/blackartslinux/$repo/os/$arch
+Server = https://blackarts-linux.mirrors.prairievoice.ca/$repo/os/$arch
+
+## South America
+# Chile
+Server = https://mirror1.cl.netactuate.com/blackarts/repos/$repo/os/$arch
+
+## Asia
+# China
+Server = https://mirrors.tuna.tsinghua.edu.cn/blackartslinux/$repo/os/$arch
+Server = https://mirrors.aliyun.com/blackartslinux/$repo/os/$arch
+Server = https://mirror.nju.edu.cn/blackartslinux/$repo/os/$arch
+# India
+Server = https://mirror.albony.in/blackarts/$repo/os/$arch
+# Japan
+Server = https://www.miraa.jp/blackarts-linux/$repo/os/$arch
+# Korea, Republic of
+Server = https://mirror.funami.tech/blackarts/$repo/os/$arch
+# Singapore
+Server = https://mirror.freedif.org/Blackarts/$repo/os/$arch
+# Taiwan
+Server = https://mirrors.cloud.tencent.com/blackartslinux/$repo/os/$arch
+# Vietnam
+Server = https://mirrors.nguyenhoang.cloud/blackarts-linux/$repo/os/$arch
+
+## Oceania
+# Australia
+Server = https://mirror.aarnet.edu.au/pub/blackarts/$repo/os/$arch
