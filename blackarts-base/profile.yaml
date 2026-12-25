@@ -1,0 +1,43 @@
+---
+
+live-session:
+  user: blackarts
+  password: blackarts
+  autologin: true
+  use-xlibre: false
+  services:
+    - acpid
+    - bluetoothd
+    - cronie
+    - cupsd
+    - metalog
+    - NetworkManager
+  user-services:
+    - dbus
+rootfs:
+  packages:
+    - mkinitcpio-nfs-utils
+    - squashfs-tools
+    - blackarts-grub-live
+  packages-init:
+    dinit:
+      - dinit-user-spawn
+      - metalog-dinit
+      - networkmanager-dinit
+      - cups-dinit
+      - blackarts-live-dinit
+    openrc:
+      - metalog-openrc
+      - networkmanager-openrc
+      - cups-openrc
+      - blackarts-live-openrc
+    runit:
+      - metalog-runit
+      - networkmanager-runit
+      - cups-runit
+      - blackarts-live-runit
+    s6:
+      - metalog-s6
+      - networkmanager-s6
+      - cups-s6
+      - blackarts-live-s6
